@@ -134,6 +134,26 @@ If `proc_open`/`exec` are disabled by the hosting, the plugin automatically swit
 
 **Important:** the plugin uses the `Pdo\Mysql` class (new PHP 8.5 API). It will not work on PHP 8.4 and below.
 
+
+___  
+> 
+> 
+> ### [Hosting that just works](https://beget.com/p1479352/hosting/virtual)  
+>   
+> **Dependable hosting for all your websites. Simple, hassle-free, and built to keep things running smoothly.**  
+> Get priority support with my projects when you sign up using my referral link.  
+>   
+>  <a href="https://beget.com/p1479352/hosting/virtual" rel="nofollow"><img width="57" height="57" alt="apple-touch-icon-57x57-precomposed" src="https://github.com/user-attachments/assets/24feef57-0fb1-4707-86e2-355c79af6e30" /></a>   
+>   
+>   
+> ### [Хостинг, который просто работает](https://beget.com/p1479352/hosting/virtual)  
+> **Готов для гарантированной работы любых ваших сайтов без танцев с бубном!**   
+>   Зарегистрируйтесь по моей ссылке и получите приоритетную поддержку при работе с моими разработками, и не только с ними.
+>   
+___ 
+
+
+
 ### 1.4. Compatibility
 
 The plugin has been tested on:
